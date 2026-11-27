@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سہیل مستری | آف لائن ڈیجیٹل حساب</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#123b5d">
+<link rel="icon" href="icon-192.png">
+<script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}</script>
+<style>
+:root{--ink:#17212b;--muted:#64748b;--line:#cbd5e1;--blue:#123b5d;--pale:#f1f6fa;--green:#e8f6ee;--red:#fff0ed;--gold:#fff7df;--purple:#f2edff}
+*{box-sizing:border-box}body{margin:0;background:#e9eef2;color:var(--ink);font-family:system-ui,"Noto Nastaliq Urdu","Noto Naskh Arabic",Arial,sans-serif;padding:18px}
+.app{max-width:1100px;margin:auto;background:white;border:1px solid #d7dee5;box-shadow:0 8px 30px #1e293b18;border-radius:14px;overflow:hidden}
+header{background:var(--blue);color:white;padding:20px 24px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}h1{font-size:26px;margin:0 0 5px}.sub{opacity:.85;font-size:14px}.badge{border:1px solid #ffffff66;border-radius:30px;padding:7px 13px;font-size:13px}
+main{padding:20px}.meta{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin-bottom:18px}.field label{display:block;font-size:14px;color:#475569;margin:0 0 6px}.field input{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff}
+.entrybox{background:var(--pale);border:1px solid #dbe5ec;border-radius:12px;padding:15px;margin-bottom:18px}.entrybox h2{font-size:18px;margin:0 0 12px}.entrygrid{display:grid;grid-template-columns:1fr 1.4fr 1fr 1fr auto;gap:10px;align-items:end}.btn{border:0;border-radius:8px;padding:11px 16px;font:inherit;font-weight:700;cursor:pointer}.add{background:#17633e;color:#fff}.secondary{background:#e6edf3;color:#18344a}.danger{background:#ffe5e1;color:#9b2c1d;padding:6px 10px}.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}table{width:100%;border-collapse:collapse;min-width:760px}th{background:linear-gradient(135deg,#eaf0f5,#dceaf4);color:#263849;font-weight:800}th,td{padding:11px 10px;border-bottom:1px solid #e2e8f0;text-align:right;white-space:nowrap}tbody tr:last-child td{border-bottom:0}.num{font-variant-numeric:tabular-nums}.positive{color:#17633e;font-weight:800;background:#e9f8ef}.wagecell{color:#138447!important;font-weight:800;background:#effbf3}.paidcell{color:#c7352b!important;font-weight:800;background:#fff1ef}.duecell{color:#6841c6!important;font-weight:900;background:#f3efff;text-shadow:0 0 10px #9b7be955}.duepulse{animation:pulseDue 1.8s ease-in-out infinite}@keyframes pulseDue{0%,100%{box-shadow:inset 0 0 0 0 #9b7be900;text-shadow:0 0 5px #9b7be955}50%{box-shadow:inset 0 0 12px #9b7be922;text-shadow:0 0 12px #9b7be9}}.zero{color:#64748b}.totals{margin-top:16px;border:2px solid #b8c9d6;border-radius:12px;overflow:hidden}.totals h2{margin:0;padding:10px 14px;background:#eaf0f5;font-size:18px}.summary{display:grid;grid-template-columns:repeat(4,1fr)}.sum{padding:14px;border-left:1px solid #d7e0e7;background:#fbfdff}.sum:nth-child(1){background:#effbf3}.sum:nth-child(2){background:#fff1ef}.sum:nth-child(3){background:#f3efff}.sum:nth-child(4){background:#fff7df}.sum:last-child{border-left:0}.sum small{display:block;color:var(--muted);margin-bottom:5px}.sum strong{font-size:21px}.due{background:var(--green)}.note{color:var(--muted);font-size:13px;margin:12px 2px}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.footer{padding:12px 20px;background:#f8fafc;color:#64748b;font-size:12px;text-align:center}
+@media(max-width:700px){body{padding:0}.app{border-radius:0}.meta{grid-template-columns:1fr 1fr}.meta .field:first-child{grid-column:1/-1}.entrygrid{grid-template-columns:1fr 1fr}.entrygrid .wide{grid-column:1/-1}.summary{grid-template-columns:1fr 1fr}.sum:nth-child(2){border-left:0}.sum:nth-child(-n+2){border-bottom:1px solid #d7e0e7}header{padding:17px}main{padding:14px}}
+@media print{body{background:white;padding:0}.app{box-shadow:none;border:0}.entrybox,.actions,.deletecol{display:none!important}header{background:white;color:#111;border-bottom:2px solid #222;padding:8px 0}.badge{border-color:#555}.footer{background:white}.tablewrap{overflow:visible}table{min-width:0}th,td{padding:7px;font-size:12px}}
+</style></head>
+<body><div class="app">
+<header><div><h1>سہیل مستری</h1><div class="sub">پروفیشنل کنسٹرکشن ورکر</div></div><div class="badge">اردو کھاتہ • خودکار حساب</div></header>
+<main>
+<section class="meta">
+ <div class="field"><label>ٹھیکیدار / پارٹی کا نام</label><input id="contractor" placeholder="مثلاً: محمد صاحب"></div>
+ <div class="field"><label>کام کی جگہ / سائٹ</label><input id="site" placeholder="مثلاً: گلشن سائٹ"></div>
+ <div class="field"><label>مہینہ / مدت</label><input id="period" placeholder="مثلاً: نومبر 2026"></div>
+</section>
+<section class="entrybox"><h2>نئی انٹری شامل کریں</h2><div class="entrygrid">
+ <div class="field"><label>تاریخ</label><input type="date" id="date"></div>
+ <div class="field wide"><label>کام کی تفصیل</label><input id="detail" placeholder="مثلاً: مستری کی دِہاڑی / پلستر کا کام"></div>
+ <div class="field"><label>آج کی مزدوری (روپے)</label><input type="number" min="0" id="wage" placeholder="3000"></div>
+ <div class="field"><label>وصول شدہ رقم (روپے)</label><input type="number" min="0" id="paid" placeholder="1500"></div>
+ <button class="btn add" id="addBtn">＋ انٹری شامل کریں</button>
+</div></section>
+<div class="tablewrap"><table><thead><tr><th>نمبر</th><th>تاریخ</th><th>تفصیل</th><th>مزدوری</th><th>وصولی</th><th>اس انٹری کا بقایا</th><th>کل چلتا بقایا</th><th class="deletecol">عمل</th></tr></thead><tbody id="rows"><tr id="empty"><td colspan="8" style="text-align:center;color:#64748b;padding:25px">ابھی کوئی انٹری موجود نہیں۔ اوپر سے پہلی انٹری شامل کریں۔</td></tr></tbody></table></div>
+<section class="totals"><h2>مکمل کھاتے کا خلاصہ</h2><div class="summary">
+ <div class="sum"><small>کل مزدوری</small><strong id="totalWage">0</strong></div><div class="sum"><small>کل وصولی</small><strong id="totalPaid">0</strong></div><div class="sum"><small>کل بقایا</small><strong id="totalDue">0</strong></div><div class="sum due"><small>آخری چلتا بقایا</small><strong id="runningDue">0</strong></div>
+</div></section>
+<div class="note">نوٹ: ہر انٹری میں بقایا = مزدوری − وصولی۔ چلتا بقایا پچھلے بقایا میں نئی انٹری کا بقایا جمع کرکے نکلتا ہے۔ رقم پاکستانی روپے میں ہے۔</div>
+<div class="actions"><button class="btn secondary" onclick="window.print()">🖨 بل / PDF بنائیں</button><button class="btn secondary" id="csvBtn">⬇ ایکسل کے لیے CSV</button><button class="btn secondary" id="backupBtn">💾 بیک اَپ محفوظ کریں</button><label class="btn secondary" for="restoreFile" style="cursor:pointer">📂 بیک اَپ واپس لائیں</label><input id="restoreFile" type="file" accept="application/json,.json" hidden><button class="btn secondary" id="sampleBtn">مثالی حساب بھریں</button><button class="btn danger" id="clearBtn">سارا کھاتہ صاف کریں</button></div>
+</main><div class="footer">سہیل مستری — یہ آف لائن ورژن ہے؛ ڈیٹا اسی موبائل کے اسی براؤزر میں محفوظ رہتا ہے۔ موبائل/براؤزر کا ڈیٹا صاف کرنے سے پہلے بیک اَپ ضرور لیں۔ بل بنانے کے لیے پرنٹ کریں اور “Save as PDF” منتخب کریں۔</div></div>
+<script>
+const $=id=>document.getElementById(id);let entries=JSON.parse(localStorage.getItem('sohailEntries')||localStorage.getItem('munshiEntries')||'[]');
+['contractor','site','period'].forEach(id=>{$(id).value=localStorage.getItem('sohail_'+id)||'';$(id).addEventListener('input',()=>localStorage.setItem('sohail_'+id,$(id).value));});
+$('date').value=new Date().toISOString().slice(0,10);
+const money=n=>new Intl.NumberFormat('en-PK',{maximumFractionDigits:0}).format(n||0);
+function render(){let body=$('rows');body.innerHTML='';let tw=0,tp=0,run=0;if(!entries.length){body.innerHTML='<tr><td colspan="8" style="text-align:center;color:#64748b;padding:25px">ابھی کوئی انٹری موجود نہیں۔ اوپر سے پہلی انٹری شامل کریں۔</td></tr>'}
+entries.forEach((e,i)=>{let due=Number(e.wage)-Number(e.paid);tw+=Number(e.wage);tp+=Number(e.paid);run+=due;let tr=document.createElement('tr');tr.innerHTML=`<td>${i+1}</td><td>${e.date||''}</td><td>${escapeHtml(e.detail||'—')}</td><td class="num wagecell">🟢 ${money(e.wage)}</td><td class="num paidcell">🔴 ${money(e.paid)}</td><td class="num duecell">${money(due)}</td><td class="num duecell duepulse">${money(run)}</td><td class="deletecol"><button class="btn danger" onclick="removeEntry(${i})">حذف</button></td>`;body.appendChild(tr)});
+$('totalWage').textContent='🟢 '+money(tw)+' روپے';$('totalPaid').textContent='🔴 '+money(tp)+' روپے';$('totalDue').textContent=money(tw-tp)+' روپے';$('runningDue').textContent=money(run)+' روپے';localStorage.setItem('sohailEntries',JSON.stringify(entries));}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('addBtn').onclick=()=>{let wage=Number($('wage').value),paid=Number($('paid').value);if(!$('date').value){alert('تاریخ درج کریں');return}if(wage<0||paid<0||(!wage&&!paid)){alert('مزدوری یا وصولی کی رقم درج کریں');return}entries.push({date:$('date').value,detail:$('detail').value,wage,paid});$('detail').value='';$('wage').value='';$('paid').value='';render()};
+window.removeEntry=i=>{if(confirm('کیا یہ انٹری حذف کرنی ہے؟')){entries.splice(i,1);render()}};
+$('clearBtn').onclick=()=>{if(confirm('کیا آپ پورا کھاتہ صاف کرنا چاہتے ہیں؟')){entries=[];render()}};
+$('sampleBtn').onclick=()=>{entries=[{date:'2026-11-01',detail:'مستری کی دِہاڑی',wage:3000,paid:1500},{date:'2026-11-02',detail:'مستری کی دِہاڑی',wage:3000,paid:2000},{date:'2026-11-03',detail:'مستری کی دِہاڑی',wage:3000,paid:1000},{date:'2026-11-04',detail:'مستری کی دِہاڑی',wage:3000,paid:0}];render()};
+$('csvBtn').onclick=()=>{let lines=[['نمبر','تاریخ','تفصیل','مزدوری','وصولی','انٹری بقایا','چلتا بقایا']];let run=0;entries.forEach((e,i)=>{let d=Number(e.wage)-Number(e.paid);run+=d;lines.push([i+1,e.date,e.detail,e.wage,e.paid,d,run])});let csv='\ufeff'+lines.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));a.download='sohail-rb-hisaab.csv';a.click();URL.revokeObjectURL(a.href)};
+$('backupBtn').onclick=()=>{const data={brand:'سہیل مستری',contractor:$('contractor').value,site:$('site').value,period:$('period').value,entries};const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download='sohail-mistri-backup.json';a.click();URL.revokeObjectURL(a.href)};
+$('restoreFile').onchange=async ev=>{const f=ev.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(!Array.isArray(d.entries))throw Error();entries=d.entries;['contractor','site','period'].forEach(id=>{$(id).value=d[id]||'';localStorage.setItem('sohail_'+id,$(id).value)});render();alert('بیک اَپ کامیابی سے واپس آ گیا۔')}catch(e){alert('یہ بیک اَپ فائل درست نہیں ہے۔')}ev.target.value=''};
+render();
+</script></body></html>

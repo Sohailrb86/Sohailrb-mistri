@@ -1,0 +1,17 @@
+{
+  "id":"./",
+  "name":"سہیل مستری ڈیجیٹل حساب",
+  "short_name":"سہیل مستری",
+  "lang":"ur",
+  "dir":"rtl",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#e9eef2",
+  "theme_color":"#123b5d",
+  "description":"روزانہ مزدوری، وصولی اور بقایا کا آف لائن حساب",
+  "icons":[
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}

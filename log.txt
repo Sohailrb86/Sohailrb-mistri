@@ -1,0 +1,435 @@
+01-01 05:00:26.453  1297  1297 D CompatConfig: Adding: com.android.server.compat.config.Change@af8a27d
+01-01 05:00:34.818  1297  1453 D StorageManagerService: Thinking about init, mBootCompleted=false, mDaemonConnected=true
+01-01 05:00:34.819  1297  1453 D StorageManagerService: Thinking about reset, mBootCompleted=false, mDaemonConnected=true
+01-01 05:00:34.819  1297  1453 D StorageManagerService: java.lang.Throwable
+01-01 05:00:34.819  1297  1453 D StorageManagerService: 	at com.android.server.StorageManagerService.resetIfBootedAndConnected(StorageManagerService.java:1144)
+01-01 05:00:34.819  1297  1453 D StorageManagerService: 	at com.android.server.StorageManagerService.handleDaemonConnected(StorageManagerService.java:1347)
+01-01 05:00:34.819  1297  1453 D StorageManagerService: 	at com.android.server.StorageManagerService.access$1200(StorageManagerService.java:238)
+01-01 05:00:34.819  1297  1453 D StorageManagerService: 	at com.android.server.StorageManagerService$StorageManagerServiceHandler.handleMessage(StorageManagerService.java:769)
+01-01 05:00:34.819  1297  1453 D StorageManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+01-01 05:00:34.819  1297  1453 D StorageManagerService: 	at android.os.Looper.loop(Looper.java:257)
+01-01 05:00:34.819  1297  1453 D StorageManagerService: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+01-01 05:00:34.822  1297  1453 D StorageManagerService: Got locale en-US from mount service
+01-01 05:00:34.826  1297  1453 E HistoricalRegistry: Interaction before persistence initialized
+01-01 05:00:34.837  1297  1453 I ActivityTaskManager: Config changes=100 {1.0 ?mcc?mnc [en_US] ldltr sw360dp w360dp h744dp 320dpi nrml long port ?uimode ?night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 720, 1544) mAppBounds=Rect(0, 54 - 720, 1544) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6 themeId=0 nightModeLevel = -1}
+01-01 05:00:34.839  1297  1453 I WindowManager: Override config changes=100 {1.0 ?mcc?mnc [en_US] ldltr sw360dp w360dp h744dp 320dpi nrml long port ?uimode ?night finger -keyb/v/h -nav/h winConfig={ mBounds=Rect(0, 0 - 720, 1544) mAppBounds=Rect(0, 54 - 720, 1544) mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.6 themeId=0 nightModeLevel = -1} for displayId=0
+01-01 05:00:34.843  1297  1453 D StorageManagerService: Setting system properties to en-US from mount service
+01-01 05:00:34.847  1297  1453 D StorageManagerService: Thinking about init, mBootCompleted=false, mDaemonConnected=true
+01-01 05:00:34.848  1297  1453 D StorageManagerService: Thinking about reset, mBootCompleted=false, mDaemonConnected=true
+01-01 05:00:34.848  1297  1453 D StorageManagerService: java.lang.Throwable
+01-01 05:00:34.848  1297  1453 D StorageManagerService: 	at com.android.server.StorageManagerService.resetIfBootedAndConnected(StorageManagerService.java:1144)
+01-01 05:00:34.848  1297  1453 D StorageManagerService: 	at com.android.server.StorageManagerService.handleDaemonConnected(StorageManagerService.java:1347)
+01-01 05:00:34.848  1297  1453 D StorageManagerService: 	at com.android.server.StorageManagerService.access$1200(StorageManagerService.java:238)
+01-01 05:00:34.848  1297  1453 D StorageManagerService: 	at com.android.server.StorageManagerService$StorageManagerServiceHandler.handleMessage(StorageManagerService.java:769)
+01-01 05:00:34.848  1297  1453 D StorageManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+01-01 05:00:34.848  1297  1453 D StorageManagerService: 	at android.os.Looper.loop(Looper.java:257)
+01-01 05:00:34.848  1297  1453 D StorageManagerService: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+01-01 05:00:34.848  1297  1453 D StorageManagerService: Got locale en-US from mount service
+01-01 05:00:34.849  1297  1453 E HistoricalRegistry: Interaction before persistence initialized
+01-01 05:00:34.849  1297  1453 D StorageManagerService: Setting system properties to en-US from mount service
+01-01 05:00:40.037  1297  1609 D _V_Sensor_AutoBrightnessDefaultCurveV1: CalcOrig Brightness current br= 4573.4536 lux=91.0
+01-01 05:00:41.825  1297  1453 I _V_SettingsProvider: insert settings success:false, table:SETTINGS_GLOBAL name:isolated_storage_remote value:null pkg:android userId:0
+01-01 05:00:41.825  1297  1453 D StorageManagerService: Isolated storage local flag 0 and remote flag 0 resolved to true
+01-01 05:00:43.453  1297  1341 W ActivityManager: Slow operation: 64ms so far, now at startProcess: done updating battery stats
+01-01 05:00:45.453  1297  1341 W ActivityManager: Slow operation: 52ms so far, now at startProcess: done updating pids map
+01-01 05:00:48.346  1297  2453 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 05:00:48.347  1297  2453 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+01-01 05:00:48.347  1297  2453 D ExplicitHealthCheckController: Getting health check requested packages
+01-01 05:00:48.672  1297  2453 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10062; state: DISABLED
+01-01 05:00:48.672  1297  2453 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10062; state: DISABLED
+01-01 05:00:49.912  1297  2453 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.phenotype.service.START pkg=com.google.android.gms } U=0: not found
+01-01 05:00:49.927  1297  2453 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@72f8127
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at com.vivo.upslide.qs.switcher.c.M(SwitcherHelper.java:719)
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at com.vivo.upslide.qs.switcher.c.<init>(SwitcherHelper.java:380)
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at com.vivo.upslide.d.ay(UpSlideHelper.java:1105)
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at com.vivo.upslide.d.a(UpSlideHelper.java:502)
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at com.vivo.upslide.e.a(UpSlideManager.java:126)
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at com.vivo.upslide.UpSlideService.onCreate(UpSlideService.java:391)
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at android.app.ActivityThread.handleCreateService(ActivityThread.java:4524)
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at android.app.ActivityThread.access$1700(ActivityThread.java:265)
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2171)
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at android.os.Handler.dispatchMessage(Handler.java:106)
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at android.os.Looper.loop(Looper.java:257)
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at android.app.ActivityThread.main(ActivityThread.java:8192)
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at java.lang.reflect.Method.invoke(Native Method)
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:626)
+01-01 05:00:50.453  2348  2515 D _V_ANRMonitor:     at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1015)
+01-01 05:00:50.730  1297  2453 W StorageManagerService: No primary storage defined yet; hacking together a stub
+01-01 05:00:51.342  1297  2453 I _V_SettingsProvider: insert settings success:false, table:SETTINGS_SYSTEM name:search_data_change value:1 pkg:com.vivo.upslide userId:0
+01-01 05:00:52.085  1297  2453 I WindowManager: Relayout Window{4af9959 u0 SideSlideGestureBar-Right}: oldVis=0, newVis=0, requestedWidth=48, requestedHeight=1544
+01-01 05:00:53.052  1297  2453 W _V_ActivityManager: Failed to find provider:com.vivo.Tips for user 0
+01-01 05:00:53.107  1297  2453 D _V_VivoPowerManagerService:  Received from keyguard isKeyguarActive = false
+01-01 05:00:53.135  1297  2453 I _V_SettingsProvider: insert settings success:false, table:SETTINGS_SYSTEM name:finger_for_bouncer_show value:0 pkg:com.android.systemui userId:0
+01-01 05:00:53.696  1297  1453 D StorageManagerService: Thinking about init, mBootCompleted=true, mDaemonConnected=true
+01-01 05:00:53.697  1297  1453 D StorageManagerService: Setting up emulation state, initlocked=false
+01-01 05:00:53.827  1297  1453 D StorageManagerService: Thinking about reset, mBootCompleted=true, mDaemonConnected=true
+01-01 05:00:53.827  1297  1453 D StorageManagerService: java.lang.Throwable
+01-01 05:00:53.827  1297  1453 D StorageManagerService: 	at com.android.server.StorageManagerService.resetIfBootedAndConnected(StorageManagerService.java:1144)
+01-01 05:00:53.827  1297  1453 D StorageManagerService: 	at com.android.server.StorageManagerService.handleBootCompleted(StorageManagerService.java:2164)
+01-01 05:00:53.827  1297  1453 D StorageManagerService: 	at com.android.server.StorageManagerService.access$1100(StorageManagerService.java:238)
+01-01 05:00:53.827  1297  1453 D StorageManagerService: 	at com.android.server.StorageManagerService$StorageManagerServiceHandler.handleMessage(StorageManagerService.java:765)
+01-01 05:00:53.827  1297  1453 D StorageManagerService: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+01-01 05:00:53.827  1297  1453 D StorageManagerService: 	at android.os.Looper.loop(Looper.java:257)
+01-01 05:00:53.827  1297  1453 D StorageManagerService: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+01-01 05:00:53.827  1297  1453 I StorageSessionController: Started resetting external storage service...
+01-01 05:00:53.827  1297  1453 I StorageSessionController: Finished resetting external storage service
+01-01 05:00:53.828  1297  1453 I StorageManagerService: Resetting vold...
+01-01 05:00:53.829  1297  1453 I StorageManagerService: Reset vold
+01-01 05:00:57.299  1297  1453 I StorageManagerService: Mounting volume VolumeInfo{emulated;0}:
+01-01 05:00:57.299  1297  1453 I StorageManagerService:     type=EMULATED diskId=null partGuid= mountFlags=PRIMARY|VISIBLE 
+01-01 05:00:57.299  1297  1453 I StorageManagerService:     mountUserId=0 state=UNMOUNTED 
+01-01 05:00:57.299  1297  1453 I StorageManagerService:     fsType=null fsUuid=null fsLabel=null 
+01-01 05:00:57.299  1297  1453 I StorageManagerService:     path=null internalPath=null 
+01-01 05:00:57.394  1297  1453 I StorageSessionController: On volume mount VolumeInfo{emulated;0}:
+01-01 05:00:57.394  1297  1453 I StorageSessionController:     type=EMULATED diskId=null partGuid= mountFlags=PRIMARY|VISIBLE 
+01-01 05:00:57.394  1297  1453 I StorageSessionController:     mountUserId=0 state=CHECKING 
+01-01 05:00:57.394  1297  1453 I StorageSessionController:     fsType=null fsUuid=null fsLabel=null 
+01-01 05:00:57.394  1297  1453 I StorageSessionController:     path=/storage/emulated internalPath=/data/media 
+01-01 05:00:57.395  1297  1453 I StorageSessionController: Creating connection for user: 0
+01-01 05:00:57.396  1297  1453 I StorageSessionController: Creating and starting session with id: emulated;0
+01-01 05:00:57.396  1297  1453 I StorageUserConnection: Binding to the ExternalStorageService for user 0
+01-01 05:00:57.412  1297  1453 W _V_VivoAmsImpl: mCallerApp.pid =1297,mCallerApp.uid=1000
+01-01 05:00:57.413  1297  1453 W _V_VivoAmsImpl: mCallingPidFilter=372,mCallingUidFilter=0
+01-01 05:00:57.415  1297  1453 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10000; state: DISABLED
+01-01 05:00:57.415  1297  1453 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10000; state: ENABLED
+01-01 05:00:57.425  1297  1453 I StorageUserConnection: Bound to the ExternalStorageService for user 0
+01-01 05:01:00.287  1297  1453 I StorageManagerService: Mounted volume VolumeInfo{emulated;0}:
+01-01 05:01:00.287  1297  1453 I StorageManagerService:     type=EMULATED diskId=null partGuid= mountFlags=PRIMARY|VISIBLE 
+01-01 05:01:00.287  1297  1453 I StorageManagerService:     mountUserId=0 state=MOUNTED 
+01-01 05:01:00.287  1297  1453 I StorageManagerService:     fsType=null fsUuid=null fsLabel=null 
+01-01 05:01:00.287  1297  1453 I StorageManagerService:     path=/storage/emulated internalPath=/data/media 
+01-01 05:01:00.288  1297  1453 I StorageSessionController: Notifying volume state changed for session with id: emulated;0
+01-01 05:01:00.436  1297  1453 I StorageSessionController: Notifying volume state changed for session with id: emulated;0
+01-01 05:01:01.075  1297  1453 I StorageSessionController: Notifying volume state changed for session with id: emulated;0
+01-01 05:01:01.568  1297  1453 D StorageManagerService: Volume emulated;0 broadcasting mounted to UserHandle{0}
+01-01 05:01:01.619  1297  1453 D StorageManagerService: Volume emulated;0 broadcasting mounted to UserHandle{0}
+01-01 05:01:02.732  1297  2453 D _V_WindowManager: finishDrawingWindow: Window{637cf8b u0 NotificationShade} mDrawState=DRAW_PENDING
+01-01 05:01:03.172  1297  2453 W _V_VivoAmsImpl: mCallerApp.pid =3731,mCallerApp.uid=10184
+01-01 05:01:03.172  1297  2453 W _V_VivoAmsImpl: mCallingPidFilter=3731,mCallingUidFilter=10184
+01-01 05:01:03.182  1297  2453 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10184; state: DISABLED
+01-01 05:01:03.183  1297  2453 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10184; state: ENABLED
+01-01 05:01:03.472  1297  2453 D CompatibilityChangeReporter: Compat change id reported: 132649864; UID 1001; state: DISABLED
+01-01 05:01:12.643  1297  2453 W _V_VivoAmsImpl: mCallerApp.pid =4733,mCallerApp.uid=10139
+01-01 05:01:12.643  1297  2453 W _V_VivoAmsImpl: mCallingPidFilter=4733,mCallingUidFilter=10139
+01-01 05:01:12.645  1297  2453 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10139; state: DISABLED
+01-01 05:01:12.646  1297  2453 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10139; state: ENABLED
+01-01 05:01:14.035  1297  2453 D _V_VivoNetworkAnalyser: recordDnsEvent eventType = 1 returnCode = 7 hostname = android.googleapis.com uid = 10183
+01-01 05:01:15.584  1297  5360 E ActivityManager:     4% 2453/Binder:1297_E: 2.6% user + 1.3% kernel
+01-01 05:01:15.584  1297  5360 E ActivityManager:   2.5% 4198/com.google.android.projection.gearhead:shared: 2.2% user + 0.3% kernel / faults: 1453 minor
+01-01 05:01:17.061  1297  2453 W BroadcastQueue: Skipping deliver [foreground] BroadcastRecord{748a3b5 u-1 android.intent.action.SCREEN_ON} to ReceiverList{e02ed63 2755 com.google.android.marvin.talkback/10196/u0 remote:a142f92}: process gone or crashing
+01-01 05:01:20.754  1297  2453 D _V_VivoNetworkAnalyser: recordDnsEvent eventType = 1 returnCode = 7 hostname = asia-st-exappupgrade.vivoglobal.com uid = 10075
+01-01 05:01:20.823  1297  1609 D _V_Sensor_AutoBrightnessDefaultCurveV1: CalcOrig Brightness current br= 4531.7407 lux=56.0
+01-01 05:01:21.128  1297  2453 D ConnectivityService: requestNetwork for uid/pid:10182/5130 NetworkRequest [ TRACK_DEFAULT id=54, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10182 AdministratorUids: [] RequestorUid: 10182 RequestorPackageName: com.android.vending] ]
+01-01 05:01:24.191  1297  2453 W ActivityManager: Slow operation: 52ms so far, now at attachApplicationLocked: immediately after bindApplication
+01-01 05:01:24.193  1297  2453 W ActivityManager: Slow operation: 54ms so far, now at attachApplicationLocked: after updateLruProcessLocked
+01-01 05:01:24.204  1297  2453 W ActivityManager: Slow operation: 65ms so far, now at attachApplicationLocked: after mServices.attachApplicationLocked
+01-01 05:01:26.180  1297  2453 I ActivityManager: Killing 3602:com.android.BBKCrontab/1000 (adj 985): empty #17
+01-01 05:01:26.180  1297  2453 D _V_VivoObserver: notifyAppDiedForVirtualDisplay app: ProcessRecord{16990c8 3602:com.android.BBKCrontab/1000}
+01-01 05:01:31.204  1297  2453 D ConnectivityService: requestNetwork for uid/pid:1001/6325 NetworkRequest [ TRACK_DEFAULT id=69, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 1001 AdministratorUids: [] RequestorUid: 1001 RequestorPackageName: com.mediatek.ims] ]
+01-01 05:01:31.547  1297  2453 W _V_ActivityManager: Failed to find provider:com.vivo.daemonservice.unifiedconfigprovider for user 0
+01-01 05:01:56.453  1297  7227 W PackageManager: Cannot suspend package "com.android.vending": required for package verification
+01-01 05:02:24.372  1297  2453 D _V_VivoNetworkAnalyser: recordDnsEvent eventType = 1 returnCode = 7 hostname = asia-st-exappupgrade.vivoglobal.com uid = 10075
+01-01 05:02:27.426  1297  2453 D _V_ActivityManager: StartMode packageName = com.whatsapp.w4b ,pid = -1 ,alwaysRestrict = true ,startMode = 2 ,UidRec:UidRecord{8884ecd u0a223 RCVR idle change:uncached procs:1 seq(0,0,0)}
+01-01 05:02:27.530  1297  2453 W _V_AlarmAlign: Doont set to kernel
+01-01 05:02:27.531  1297  2453 W _V_AlarmAlign: Doont set to kernel
+01-01 05:02:27.799  1297  2453 D _V_NotificationService: DEBUG_OVERRIDE_NOTIFY:enqueueNotificationWithTag pkg=com.whatsapp.w4b opPkg=com.whatsapp.w4btag=null notification=Notification(channel=critical_app_alerts@1 shortcut=null contentView=null vibrate=null sound=null tick defaults=0x0 flags=0x0 color=0xff1b8755 category=err vis=PUBLIC internalType=0 internalPriority=0 internalGroupPriority=0 internalFlag=0) userId =0
+01-01 05:02:29.373  1297  2453 W _V_AlarmAlign: Doont set to kernel
+01-01 05:02:29.373  1297  2453 W _V_AlarmAlign: Doont set to kernel
+01-01 05:02:29.432  1297  2453 W _V_AlarmAlign: Doont set to kernel
+01-01 05:02:29.432  1297  2453 W _V_AlarmAlign: Doont set to kernel
+01-01 05:02:30.007  1297  2453 D _V_VivoNetworkAnalyser: recordDnsEvent eventType = 1 returnCode = 7 hostname = asia-exstsdk.vivoglobal.com uid = 10061
+01-01 05:02:31.928  1297  2453 W _V_AlarmAlign: Doont set to kernel
+01-01 05:02:31.928  1297  2453 W _V_AlarmAlign: Doont set to kernel
+01-01 05:02:31.953  1297  2453 W _V_AlarmAlign: Doont set to kernel
+01-01 05:02:31.953  1297  2453 W _V_AlarmAlign: Doont set to kernel
+01-01 05:02:31.963  1297  2453 I _V_SettingsProvider: insert settings success:false, table:SETTINGS_SYSTEM name:sim_state value:0 pkg:com.vivo.daemonService userId:0
+01-01 05:02:32.101  1297  2453 D _V_ActivityManager: StartMode packageName = com.android.externalstorage ,pid = -1 ,alwaysRestrict = true ,startMode = 2 ,UidRec:null
+01-01 05:02:32.103  1297  2453 D CompatibilityChangeReporter: Compat change id reported: 135634846; UID 10064; state: DISABLED
+01-01 05:02:32.103  1297  2453 D CompatibilityChangeReporter: Compat change id reported: 135754954; UID 10064; state: ENABLED
+01-01 05:02:36.453  1297  5440 D _V_ActivityManager: StartMode packageName = com.google.android.gms ,pid = -1 ,alwaysRestrict = true ,startMode = 2 ,UidRec:UidRecord{ddd43ee u0a183 FGS  procs:3 seq(0,0,0)}
+01-01 05:02:38.473  1297  2453 D _V_ActivityManager: StartMode packageName = com.google.android.gms ,pid = -1 ,alwaysRestrict = true ,startMode = 2 ,UidRec:UidRecord{ddd43ee u0a183 FGS  procs:4 seq(0,0,0)}
+01-01 05:02:50.174  1297  2453 W _V_PackageManager: ## return empyt for Intent { act=vivo.vtouch.application.resumed flg=0x10 pkg=com.vivo.vtouch (has extras) } pkgName:com.vivo.vtouch
+01-01 05:02:50.453  1297  1323 D _V_VivoActivityRecordImpl: setInvolveInDisplayAreaAnim true , ActivityRecord{5fcd2f u0 com.bbk.launcher2/.Launcher t2 d0}
+01-01 05:02:50.490  1297  2453 D _V_RMS-Preload: notifyRmsActivityStart :com.bbk.launcher2 started 0
+01-01 05:02:50.532  1297  2453 D _V_VivoKeyguardControllerImpl: setKeyguardShown keyguardShowing = false, aodShowing = false, aodChanged = false, mKeyguardGoingAway = true ,caller by com.android.server.wm.KeyguardController.setKeyguardShown:188 com.android.server.wm.ActivityTaskManagerService.setLockScreenShown:3800 android.app.IActivityTaskManager$Stub.onTransact:3037 android.os.Binder.execTransactInternal:1159 android.os.Binder.execTransact:1123 <bottom of call stack> <bottom of call stack> <bottom of call stack> <bottom of call stack> <bottom of call stack> 
+01-01 05:02:50.533  1297  2453 W ActivityTaskManager: updateKeyguardSleepToken sleepToken = null showing = false
+01-01 05:02:50.719  1297  2453 I WindowManager: Relayout Window{a5cb382 u0 SideSlideGestureBar-Bottom}: oldVis=8, newVis=0, requestedWidth=720, requestedHeight=28
+01-01 05:02:50.916  1297  2453 I _V_SettingsProvider: insert settings success:true, table:SETTINGS_SYSTEM name:video_record_status value:-1 pkg:com.vivo.daemonService userId:0
+01-01 05:02:51.059  1297  2453 I WindowManager: Relayout Window{214e477 u0 com.bbk.launcher2/com.bbk.launcher2.Launcher}: oldVis=0, newVis=0, requestedWidth=720, requestedHeight=1544
+01-01 05:03:06.469  1297  8625 D _V_VivoKeyguardControllerImpl: handleAllowOccludeKeyguard FOR 0 mTopRunningActivity = ActivityRecord{44bb28 u0 com.vivo.magazine/.pager.view.PreviewActivity t3006 d0} mLastTopRunningActivity = null , mOccluded = true, lastOccluded = false, allow = truecom.android.server.wm.VivoKeyguardControllerImpl.visibilitiesUpdated:218 com.android.server.wm.KeyguardController$KeyguardDisplayState.visibilitiesUpdated:567 com.android.server.wm.KeyguardController.visibilitiesUpdated:369 com.android.server.wm.ActivityStackSupervisor.endActivityVisibilityUpdate:2544 com.android.server.wm.ActivityStack.ensureActivitiesVisible:1487 com.android.server.wm.ActivityStack.ensureActivitiesVisible:1453 com.android.server.wm.ActivityStack.goToSleep:1180 com.android.server.wm.ActivityStack.goToSleepIfPossible:1163 com.android.server.wm.ActivityStack.checkReadyForSleep:1118 com.android.server.wm.ActivityStack.resumeTopActivityUncheckedLocked:1708 com.android.server.wm.RootWindowContainer.resumeFocusedStacksTopActivities:2576 com.android.server.wm.ActivityStarter.startActivityInner:2331 com.android.server.wm.ActivityStarter.startActivityUnchecked:1948 com.android.server.wm.ActivityStarter.executeRequest:1572 com.android.server.wm.ActivityStarter.execute:848 
+01-01 05:03:06.470  1297  8625 W _V_VivoStack: 	at com.android.server.wm.ActivityStack.ensureActivitiesVisible(ActivityStack.java:1453)
+10-08 21:10:57.287  1297  1320 E _V_VivoVibratorServiceImpl: onProcessDied pid: 13453,uid: 10204
+10-08 21:27:55.313  1297  2453 E _V_VivoVibratorServiceImpl: opPkg=com.android.systemui, effect=OneShot{mDuration=200, mAmplitude=-1}, isSupportTypeLinearMotor=0
+10-08 21:35:01.453   938   938 E wificond: vivo add tx_good 2066 tx_bad 3 rx_good 775 tx_retry 114
+10-08 21:36:32.186   938   938 E wificond: vivo add tx_good 4534 tx_bad 6 rx_good 1774 tx_retry 345
+10-08 21:37:02.393   938   938 E wificond: vivo add tx_good 5435 tx_bad 6 rx_good 2167 tx_retry 453
+10-08 21:38:44.453  1297  1297 E AutoBrightnessSynchronizer: MSG_UPDATE_INT 0.007843138
+10-08 21:45:09.453  1297  4991 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-08 21:48:41.453  1297  1297 I Telecom : g: formatNumberToE164, original number: ***
+10-08 21:50:05.513  1297  2453 I Telecom : Event: RecordEntry TC@9: SET_DISCONNECTED, disconnected set explicitly> DisconnectCause [ Code: (OTHER) Label: () Description: () Reason: (Connection is null, DIALED_MMI) Tone: (27) ]
+10-08 21:50:05.514  1297  2453 I Telecom : Event: RecordEntry TC@9: DESTROYED, null
+10-08 21:50:12.611  1297  1430 E _V_VivoVibratorServiceImpl: VCode collect vibrator Map={start_time=1791475546804, shock=[{intensity=255, times=1000, module=com.android.server.telecom, pattern=-1}, {intensity=145, times=80, module=com.android.server.telecom, pattern=-1}, {intensity=145, times=200, module=com.android.systemui, pattern=-1}, {intensity=145, times=200, module=com.android.systemui, pattern=-1}, {intensity=145, times=350, module=com.android.mms.service, pattern=-1}, {intensity=145, times=350, module=com.android.mms.service, pattern=-1}, {intensity=145, times=350, module=com.android.mms.service, pattern=-1}, {intensity=145, times=350, module=com.android.mms.service, pattern=-1}, {intensity=145, times=350, module=com.android.mms.service, pattern=-1}, {intensity=145, times=350, module=com.android.mms.service, pattern=-1}], end_time=1791478212611, uuid=da8db37b-f7ec-49e3-aa24-2b453e9548b5}
+10-08 21:50:16.618  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-08 21:51:15.727  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-08 21:52:37.234  1297  2453 I Telecom : Event: RecordEntry TC@12: CREATED, 
+10-08 21:52:37.492  1297  2453 I Telecom : Event: RecordEntry TC@12: SET_DISCONNECTED, disconnected set explicitly> DisconnectCause [ Code: (OTHER) Label: () Description: () Reason: (Connection is null, DIALED_MMI) Tone: (27) ]
+10-08 21:52:37.493  1297  2453 I Telecom : Event: RecordEntry TC@12: DESTROYED, null
+10-08 21:53:00.349  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-08 21:53:04.151  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-08 21:53:11.433  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-08 21:54:45.728  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-08 21:59:52.779  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-08 22:06:11.868   938   938 E wificond: vivo add tx_good 4536 tx_bad 0 rx_good 1370 tx_retry 867
+10-08 22:18:13.960  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-08 22:18:51.159  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-08 22:28:17.550  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-08 22:28:17.577  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-08 22:30:58.626  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-08 22:31:30.923  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 00:16:00.990  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 00:16:44.866  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 00:17:21.455  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 00:42:59.328  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 00:43:11.819  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 00:43:17.121  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 00:44:27.252  1297 31785 E ActivityManager:     0.5% 2453/Binder:1297_E: 0.3% user + 0.1% kernel
+10-09 00:45:02.142  1297 32672 E ActivityManager:   2% 453/android.hardware.audio.service.mediatek: 1% user + 0.9% kernel / faults: 212 minor
+10-09 00:45:36.941  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 00:45:48.911  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 00:51:48.453  1297  1320 E _V_VivoVibratorServiceImpl: onProcessDied pid: 6018,uid: 10194
+10-09 00:52:30.453  8815  8815 E VgcUtil : getFile name :theme_dir_pathnot exit in vgc_path_config.xml
+10-09 00:52:41.846  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 00:59:32.453  1297  2198 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: save to database fail,data count 39
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: android.database.sqlite.SQLiteException: no such table: usagestats_0 (code 1 SQLITE_ERROR): , while compiling: INSERT OR REPLACE INTO usagestats_0 (action,display_id,time_ms) VALUES (?,?,?)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at android.database.sqlite.SQLiteConnection.nativePrepareStatement(Native Method)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at android.database.sqlite.SQLiteConnection.acquirePreparedStatement(SQLiteConnection.java:1102)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at android.database.sqlite.SQLiteConnection.prepare(SQLiteConnection.java:667)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at android.database.sqlite.SQLiteSession.prepare(SQLiteSession.java:590)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at android.database.sqlite.SQLiteProgram.<init>(SQLiteProgram.java:61)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at android.database.sqlite.SQLiteStatement.<init>(SQLiteStatement.java:33)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at android.database.sqlite.SQLiteDatabase.executeSql(SQLiteDatabase.java:1919)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at android.database.sqlite.SQLiteDatabase.execSQL(SQLiteDatabase.java:1897)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at com.android.server.policy.motion.InputUsageDatabase.writeEventList(InputUsageDatabase.java:93)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at com.android.server.policy.motion.VivoInputUsageStatsListener.saveEventOfUser(VivoInputUsageStatsListener.java:229)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at com.android.server.policy.motion.VivoInputUsageStatsListener.access$200(VivoInputUsageStatsListener.java:28)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at com.android.server.policy.motion.VivoInputUsageStatsListener$2.handleMessage(VivoInputUsageStatsListener.java:75)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at android.os.Looper.loop(Looper.java:257)
+10-09 01:06:01.453  1297  1334 E _V_InputUsageDatabase: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+10-09 01:08:50.390  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 01:11:10.810  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 01:16:29.123  1297 17608 E ActivityManager:     0% 2453/Binder:1297_E: 0% user + 0% kernel
+10-09 01:16:29.123  1297 17608 E ActivityManager:   0.1% 453/android.hardware.audio.service.mediatek: 0.1% user + 0% kernel / faults: 538 minor 1 major
+10-09 01:19:02.596  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 02:03:16.489  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 02:08:21.979  1297  1320 E _V_VivoVibratorServiceImpl: onProcessDied pid: 24537,uid: 10245
+10-09 08:29:29.412  1297  2453 I Telecom : Event: RecordEntry TC@18: CAPABILITY_CHANGE, Current: [[ sup_hld mut !v2a]], Removed [[]], Added [[ !v2a]]
+10-09 08:29:29.412  1297  2453 I Telecom : Event: RecordEntry TC@18: PROPERTY_CHANGE, Current: [[]], Removed [[]], Added [[]]
+10-09 08:29:29.420  1297  2453 I Telecom : Event: RecordEntry TC@18: SET_DIALING, successful outgoing call
+10-09 08:29:29.739  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 08:29:59.901  1297  2453 I Telecom : Event: RecordEntry TC@21: CAPABILITY_CHANGE, Current: [[ sup_hld mut !v2a]], Removed [[]], Added [[ !v2a]]
+10-09 08:29:59.901  1297  2453 I Telecom : Event: RecordEntry TC@21: PROPERTY_CHANGE, Current: [[]], Removed [[]], Added [[]]
+10-09 08:29:59.908  1297  2453 I Telecom : Event: RecordEntry TC@21: SET_DIALING, successful outgoing call
+10-09 08:30:01.083  1297  2453 I Telecom : Event: RecordEntry TC@21: CAPABILITY_CHANGE, Current: [[ sup_hld mut]], Removed [[ !v2a]], Added [[]]
+10-09 08:30:01.217  1297  2453 I Telecom : Event: RecordEntry TC@21: CONNECTION_EVENT, mediatek.telecom.event.EVENT_CALL_ALERTING_NOTIFICATION
+10-09 08:32:57.453  1297 12378 W Telecom : Logging: Log.endSession was called with no session active.
+10-09 08:48:12.007  1297  1609 E _V_Sensor_AutoBrightnessDefaultCurveV1: calcLuxUpThreshold lastChangeUp=555 changeUP=4532
+10-09 08:48:22.408  1297  1609 E _V_Sensor_AutoBrightnessDefaultCurveV1: calcLuxUpThreshold lastChangeUp=4532 changeUP=85
+10-09 09:45:48.453 19587 19707 E bt_btif : pL2CA_DataInd_Cb: c_str():f000ffffffffffffffff7f00000002000900b600000002002000020000000200200002000000020009000000
+10-09 09:46:37.663   453   514 E libc    : Access denied finding property "audio.vafx.hp.dump"
+10-09 09:46:37.726  1297  2453 E _V_AS.AudioService: isMotorModeSupportPlayback pkgname is com.android.bbkmusic
+10-09 09:46:37.756   453   514 E libc    : Access denied finding property "audio.vafx.hp.dump"
+10-09 09:46:41.453 19587 19707 E bt_btif : pL2CA_DataInd_Cb: c_str():00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+10-09 09:46:41.453 19587 19707 E bt_btif : pL2CA_DataInd_Cb: c_str():00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000240404030e0300420607a502a762d1050000
+10-09 09:46:41.453 19587 19707 E bt_btif : pL2CA_DataInd_Cb: tMONITOR_BASIC_INFO
+10-09 09:46:41.453 19587 19707 E bt_btif : pL2CA_DataInd_Cb: c_str():000000000000000010000000000000000f000000000000006a0000007a00000079000000000000000000000000000000a662d1053e62d105
+10-09 09:46:41.453 19587 19707 E bt_btif : pL2CA_DataInd_Cb: tMONITOR_LINK_STATE
+10-09 09:46:41.453 19587 19707 E bt_btif : pL2CA_DataInd_Cb: c_str():9001ffffffffffffffff7f0000000a000900b60000000a000900b60000000a000900b6000004140009000000
+10-09 09:48:42.453  1297  3860 I chatty  : uid=1000(system) Binder:1297_17 identical 4 lines
+10-09 09:48:42.709   453   514 E libc    : Access denied finding property "audio.vafx.hp.dump"
+10-09 09:48:42.794   453   514 E libc    : Access denied finding property "audio.vafx.hp.dump"
+10-09 09:49:15.453 19587 19707 E bt_btif : pL2CA_DataInd_Cb: c_str():00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+10-09 09:49:15.453 19587 19707 E bt_btif : pL2CA_DataInd_Cb: c_str():00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000240404030e0300420607a202a7e7d8050000
+10-09 09:49:15.453 19587 19707 E bt_btif : pL2CA_DataInd_Cb: tMONITOR_BASIC_INFO
+10-09 09:49:15.453 19587 19707 E bt_btif : pL2CA_DataInd_Cb: c_str():000000000000000008000000000000000800000000000000110000001900000018000000000000000000000000000000a6e7d805a6e7d805
+10-09 09:49:15.453 19587 19707 E bt_btif : pL2CA_DataInd_Cb: tMONITOR_LINK_STATE
+10-09 09:49:15.453 19587 19707 E bt_btif : pL2CA_DataInd_Cb: c_str():5000ffffffffffffffff7f00000002000900b600000002002000020000000200200002000000020009000000
+10-09 09:51:12.238   453   514 E libc    : Access denied finding property "audio.vafx.hp.dump"
+10-09 09:51:12.333   453   514 E libc    : Access denied finding property "audio.vafx.hp.dump"
+10-09 09:51:19.763   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.775   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.786   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.797   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.808   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.819   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.830   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.841   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.852   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.863   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.874   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.884   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.895   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.906   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.917   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.928   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.939   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.950   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.960   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.971   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.982   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:19.993   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.001  1297  2453 E _V_AS.AudioService: isMotorModeSupportPlayback pkgname is com.android.bbkmusic
+10-09 09:51:20.004   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.015   453 22640 I chatty  : uid=1041(audioserver) audio.service.m identical 1 line
+10-09 09:51:20.026   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.037   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.342   453 22640 I chatty  : uid=1041(audioserver) audio.service.m identical 28 lines
+10-09 09:51:20.353   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.364   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.398   453 22640 I chatty  : uid=1041(audioserver) audio.service.m identical 3 lines
+10-09 09:51:20.409   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.420   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.441   453 22640 I chatty  : uid=1041(audioserver) audio.service.m identical 2 lines
+10-09 09:51:20.452   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.453   506 20094 D APM_AudioPolicyManager: [MTK_APM_Route]setDeviceConnectionStateInt() device: 0x80, state 0, name  format 0x4000000
+10-09 09:51:20.462   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.473   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.484   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.506   453 22640 I chatty  : uid=1041(audioserver) audio.service.m identical 2 lines
+10-09 09:51:20.516   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.527   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.538   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.549   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.560   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.572   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:20.582   453 22640 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:51:34.499   453   453 E libc    : Access denied finding property "audio.vafx.hp.dump"
+10-09 09:51:34.592   453   453 E BTAudioHalDeviceProxy: IsSessionReadysession_ptr=0xef1ef73c
+10-09 09:51:34.625   453 28884 E BTAudioHalDeviceProxy: IsSessionReadysession_ptr=0xef1ef73c
+10-09 09:52:04.664   453 28884 E libc    : Access denied finding property "audio.vafx.hp.dump"
+10-09 09:52:04.691   453 28884 E FMQ     : grantorIdx must be less than 3
+10-09 09:52:04.692   453 28884 E FMQ     : grantorIdx must be less than 3
+10-09 09:53:41.453  5490  5632 E fb4a.msys: E[N mns:DGWClient]_LogError(356)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+10-09 09:55:06.059   453 28884 E libc    : Access denied finding property "audio.vafx.hp.dump"
+10-09 09:55:06.182   453 28884 E libc    : Access denied finding property "audio.vafx.hp.dump"
+10-09 09:59:44.847   453 28884 E libc    : Access denied finding property "audio.vafx.hp.dump"
+10-09 09:59:44.946   453 28884 E libc    : Access denied finding property "audio.vafx.hp.dump"
+10-09 09:59:49.332   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.343   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.354   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.365   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.376   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.387   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.398   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.408   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.419   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.430   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.441   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.452   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.462   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.473   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.484   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.495   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.506   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.517   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.528   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.539   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.723   453 28463 I chatty  : uid=1041(audioserver) audio.service.m identical 17 lines
+10-09 09:59:49.734   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.745   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.756   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.832   453 28463 I chatty  : uid=1041(audioserver) audio.service.m identical 7 lines
+10-09 09:59:49.843   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.853   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.864   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.933   453 28463 I chatty  : uid=1041(audioserver) audio.service.m identical 6 lines
+10-09 09:59:49.944   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.955   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.968   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.980   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 09:59:49.992   453 28463 I chatty  : uid=1041(audioserver) audio.service.m identical 1 line
+10-09 09:59:50.004   453 28463 E BTAudioHalStream: out_write: state=DISABLED failed to resume
+10-09 10:00:06.170   453   509 E AudioALSADeviceConfigManager: ApplyDeviceTurnoffSequenceByName(), DeviceName = voice_speaker_output descriptor == NULL
+10-09 10:00:28.453   506 22468 V APM_AudioPolicyManager: getDevicesForStream() device {type:0x2,@:}, activeDevices AUDIO_DEVICE_NONE
+10-09 10:00:32.175   453   509 E AudioALSADeviceConfigManager: ApplyDeviceTurnoffSequenceByName(), DeviceName = voice_speaker_output descriptor == NULL
+10-09 10:38:15.074  1297  2453 E ActivityManager: Sending non-protected broadcast action.vivo.powercontrol from system 2211:com.vivo.pem/1000 pkg com.vivo.pem
+10-09 10:38:15.075  1297  2453 E ActivityManager: Sending non-protected broadcast action.vivo.powercontrol from system 2211:com.vivo.pem/1000 pkg com.vivo.pem
+10-09 10:38:15.368  1297  2453 W _V_AlarmAlign: Doont set to kernel
+10-09 10:38:15.368  1297  2453 V _V_AlarmAlign: setLocked to kernel, type = 2, when = -111, curTime = 50684022
+10-09 10:38:15.368  1297  2453 V _V_AlarmAlign: setLocked to kernel, type = 3, when = -111, curTime = 50684022
+10-09 10:38:15.368  1297  2453 W _V_AlarmAlign: Doont set to kernel
+10-09 10:51:30.650   453   509 E AudioALSADeviceConfigManager: ApplyDeviceTurnoffSequenceByName(), DeviceName = voice_speaker_output descriptor == NULL
+10-09 10:51:30.783   453   453 E AudioALSASpeechPhoneCallController: Error: Speech_MD_USAGE invalid value
+10-09 10:51:48.453 18194 18194 E _V_Utils: [SL] create ImsMmTelManager error
+10-09 10:52:37.270   453   509 E AudioALSASpeechPhoneCallController: Error: Speech_MD_USAGE invalid value
+10-09 10:52:37.289   453  4387 E AudioALSAPlaybackHandlerBase: -getHardwareBufferInfo(), pcm_get_htimestamp fail, ret = -1, pcm_get_error =  flag = 0x6
+10-09 10:52:37.295   453  4387 E AudioALSAPlaybackHandlerBase: -getHardwareBufferInfo(), pcm_get_htimestamp fail, ret = -1, pcm_get_error =  flag = 0x6
+10-09 10:52:37.453   506   506 V APM_AudioPolicyManager: setStreamVolumeIndex: stream AUDIO_STREAM_DTMF attributes={ Content type: AUDIO_CONTENT_TYPE_UNKNOWN Usage: AUDIO_USAGE_VOICE_COMMUNICATION_SIGNALLING Source: AUDIO_SOURCE_DEFAULT Flags: 0x0 Tags:  }
+10-09 10:52:37.453   506   506 V APM_AudioPolicyManager: setVolumeIndexForAttributesInt: group 5 matching with { Content type: AUDIO_CONTENT_TYPE_UNKNOWN Usage: AUDIO_USAGE_VOICE_COMMUNICATION_SIGNALLING Source: AUDIO_SOURCE_DEFAULT Flags: 0x0 Tags:  }
+10-09 10:52:37.453   506   506 V APM_AudioPolicyManager: setVolumeCurveIndex device 00020000, index 11
+10-09 10:52:40.464   453   509 E AudioALSADeviceConfigManager: ApplyDeviceTurnoffSequenceByName(), DeviceName = voice_speaker_output descriptor == NULL
+10-09 11:15:03.453   925  1242 E libnetd_resolv: QUERY_RESOLV_NETID command.uid:10210, nid:0
+10-09 11:42:36.233   453   509 E AudioALSADeviceConfigManager: ApplyDeviceTurnoffSequenceByName(), DeviceName = voice_speaker_output descriptor == NULL
+10-09 11:42:38.943   453   453 E AudioALSADeviceConfigManager: ApplyDeviceTurnoffSequenceByName(), DeviceName = voice_speaker_output descriptor == NULL
+10-09 11:46:23.512   453   453 E AudioALSADeviceConfigManager: ApplyDeviceTurnoffSequenceByName(), DeviceName = voice_speaker_output descriptor == NULL
+10-09 11:46:49.394  1297  2453 E _V_InputMethodManagerService: mCurId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME ,mCurMethodId=com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME
+10-09 11:47:04.830 26975 27048 E msys    : E[N WA]_WAJMNSStreamImplCreateConnectionReport(202)=>[LogLevel:I] WAJMNSStream/impl/report port=80, connectedIPVersion=0, resolvedIPAddressCount=1, dnsResolutionStartTimeMS=32074531, dnsResolutionEndTimeMS=32074531, dnsCacheHit=Yes, connectStartTimeMS=32074531, connectEndTimeMS=32074534, proxyConnectStartTimeMS=0, proxyConnectEndTimeMS=0
+10-09 11:47:04.836 20686 20782 E msys    : E[N WA]_WAJMNSStreamImplCreateConnectionReport(202)=>[LogLevel:I] WAJMNSStream/impl/report port=80, connectedIPVersion=0, resolvedIPAddressCount=1, dnsResolutionStartTimeMS=32074534, dnsResolutionEndTimeMS=32074535, dnsCacheHit=Yes, connectStartTimeMS=32074535, connectEndTimeMS=32074539, proxyConnectStartTimeMS=0, proxyConnectEndTimeMS=0
+10-09 11:47:10.453   941  1023 E _V_Situation: processEvent, handle:80, flush_action:0 data:0
+10-09 11:48:22.419  1297  2453 E ActivityManager: Sending non-protected broadcast com.vivo.upslide.intent.action_SET_SIDE_SLIDE_BACK_AVAILABILITY from system 13036:com.android.incallui/1001 pkg com.android.incallui
+10-09 11:48:22.737  1297  2453 E _V_AS.AudioService: isMotorModeSupportPlayback pkgname is com.android.systemui
+10-09 11:48:22.739  1297  2453 E _V_AS.AudioService: isMotorModeSupportPlayback pkgname is com.android.systemui
+10-09 11:48:22.752  1297  2453 E _V_AS.AudioService: isMotorModeSupportPlayback pkgname is com.android.bbkmusic
+10-09 11:48:23.171  1297  2453 E SensorManager: sensor or listener is null
+10-09 11:48:23.453  1297  2422 E ActivityManager: Sending non-protected broadcast com.vivo.upslide.intent.action_SET_SIDE_SLIDE_BACK_AVAILABILITY from system 13036:com.android.incallui/1001 pkg com.android.incallui
+10-09 11:48:24.453   480  2204 I libPowerHal: 1150: cpu_ctrl set cpu freq: -1 -1 -1 -1
+10-09 11:48:24.453   480  2204 I libPowerHal: [PD] 1150 update cmd:1000000, param:-1
+10-09 11:48:24.453   480  2204 I libPowerHal: [PD] 1150 update cmd:2020000 param:1
+10-09 11:48:24.453   480  2204 I libPowerHal: [PD] 1150 update cmd:1408300 param:0
+10-09 11:48:24.453   480  2204 I libPowerHal: [PD] 1150 update cmd:1000000 param:-1
+10-09 11:48:47.997   453   514 E AudioALSADeviceConfigManager: ApplyDeviceTurnoffSequenceByName(), DeviceName = voice_speaker_output descriptor == NULL
+10-09 11:48:48.117   453   514 E AudioALSASpeechPhoneCallController: Error: Speech_MD_USAGE invalid value
+10-09 11:48:56.453   480  2204 I libPowerHal: [perfLockAcq] idx:0 hdl:16719 hint:25 pid:480 duration:10000 => ret_hdl:16719
+10-09 11:48:56.453   480  2204 I libPowerHal: [PE] scn:0 hdl:16719 hint:25 comm:mtkpower@1.0-se pid:480
+10-09 11:49:39.051   453   514 E AudioALSASpeechPhoneCallController: Error: Speech_MD_USAGE invalid value
+10-09 11:49:39.082   453  4387 E AudioALSAPlaybackHandlerBase: -getHardwareBufferInfo(), pcm_get_htimestamp fail, ret = -1, pcm_get_error =  flag = 0x6
+10-09 11:49:39.088   453  4387 E AudioALSAPlaybackHandlerBase: -getHardwareBufferInfo(), pcm_get_htimestamp fail, ret = -1, pcm_get_error =  flag = 0x6
+10-09 11:54:15.453  5490  5632 E fb4a.msys: E[N mns:DGWClient]_LogError(356)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+10-09 12:11:00.453   419   425 E android.system.suspend@1.0-service: Error opening kernel wakelock stats for: wakeup28: Permission denied
+10-09 12:11:01.118  1297  2453 E SensorManager: sensor or listener is null
+10-09 12:11:01.153  1297  2453 E SensorManager: sensor or listener is null
+10-09 12:11:01.410  1297  2453 E SensorManager: sensor or listener is null
+10-09 12:11:01.423  1297  2453 E SensorManager: sensor or listener is null
+10-09 12:11:01.427  1297  2453 E SensorManager: sensor or listener is null
+10-09 12:11:01.654  1297  2453 E SensorManager: sensor or listener is null
+10-09 12:11:01.691  1297  2453 E SensorManager: sensor or listener is null
+10-09 12:11:02.474  1297  2453 E SensorManager: sensor or listener is null
+10-09 12:11:09.207  1297  2453 E SensorManager: sensor or listener is null
+10-09 12:11:09.218  1297  2453 E SensorManager: sensor or listener is null
+10-09 12:11:09.241  1297  2453 E SensorManager: sensor or listener is null
+10-09 12:11:09.344   453   514 E AudioALSADeviceConfigManager: ApplyDeviceTurnoffSequenceByName(), DeviceName = voice_speaker_output descriptor == NULL
+10-09 12:11:09.391  1297  2453 E ActivityManager: Sending non-protected broadcast com.vivo.upslide.intent.action_SET_SIDE_SLIDE_BACK_AVAILABILITY from system 13036:com.android.incallui/1001 pkg com.android.incallui
+10-09 12:11:10.242   453   514 E AudioALSASpeechPhoneCallController: Error: Speech_MD_USAGE invalid value
+10-09 12:11:10.453   506   831 I chatty  : uid=1041(audioserver) Binder:506_2 identical 1 line
+10-09 12:11:48.089   453   514 E AudioALSADeviceConfigManager: ApplyDeviceTurnonSequenceByName  DeviceName = voice_speaker_output descriptor == NULL
+10-09 12:11:48.336   453   509 E AudioMTKGainController: getGainDevice(), error, devices (65536) not support, return GAIN_DEVICE_SPEAKER
+10-09 12:11:54.812  1297  8625 I _V_Telecom: IsInGroup: 1}, 0323xxx2350,1, 1, 1791529859230, 44532
+10-09 12:11:56.022   453   509 E AudioALSADeviceConfigManager: ApplyDeviceTurnoffSequenceByName(), DeviceName = voice_speaker_output descriptor == NULL
+10-09 12:11:56.031   453   509 E AudioALSASpeechPhoneCallController: Error: Speech_MD_USAGE invalid value
+10-09 12:11:56.055   453  4387 E AudioALSAPlaybackHandlerBase: -getHardwareBufferInfo(), pcm_get_htimestamp fail, ret = -1, pcm_get_error =  flag = 0x6
+10-09 12:11:56.061   453  4387 E AudioALSAPlaybackHandlerBase: -getHardwareBufferInfo(), pcm_get_htimestamp fail, ret = -1, pcm_get_error =  flag = 0x6
+10-09 12:11:56.944   453   509 E AudioALSADeviceConfigManager: ApplyDeviceTurnoffSequenceByName(), DeviceName = voice_speaker_output descriptor == NULL
+10-09 12:12:00.453  1297  1297 I _V_Telecom: Telecom: TelecomSystem: CallerInfoAsyncQuery.startQuery number=0323xxx2350 cookie=null
+10-09 12:12:00.593   453   514 E AudioALSASpeechPhoneCallController: Error: Speech_MD_USAGE invalid value
+10-09 12:12:09.135   453   514 E AudioALSASpeechPhoneCallController: Error: Speech_MD_USAGE invalid value
+10-09 12:12:09.154   453  4387 E AudioALSAPlaybackHandlerBase: -getHardwareBufferInfo(), pcm_get_htimestamp fail, ret = -1, pcm_get_error =  flag = 0x6
+10-09 12:12:09.159   453  4387 E AudioALSAPlaybackHandlerBase: -getHardwareBufferInfo(), pcm_get_htimestamp fail, ret = -1, pcm_get_error =  flag = 0x6
+10-09 12:12:10.453   506  1516 V APM_AudioPolicyManager: getOutputForAttrInt() attributes={ Content type: AUDIO_CONTENT_TYPE_UNKNOWN Usage: AUDIO_USAGE_VOICE_COMMUNICATION_SIGNALLING Source: AUDIO_SOURCE_DEFAULT Flags: 0x400 Tags:  } stream=AUDIO_STREAM_DTMF session 3737 selectedDeviceId 0
+10-09 12:12:10.551   453   514 E AudioALSASpeechPhoneCallController: Error: Speech_MD_USAGE invalid value
+10-09 12:12:12.453 26975 27074 E msys    : E[N mns:TigonMNS]_LogError(356)=>Failed to resolve using system DNS resolver, getaddrinfo(): No address associated with hostname
+10-09 12:13:24.088   453   509 E AudioALSASpeechPhoneCallController: Error: Speech_MD_USAGE invalid value
+10-09 12:13:24.107   453  4387 E AudioALSAPlaybackHandlerBase: -getHardwareBufferInfo(), pcm_get_htimestamp fail, ret = -1, pcm_get_error =  flag = 0x6
+10-09 12:13:24.113   453  4387 E AudioALSAPlaybackHandlerBase: -getHardwareBufferInfo(), pcm_get_htimestamp fail, ret = -1, pcm_get_error =  flag = 0x6
+10-09 12:13:55.712  1297  2453 E ActivityManager: Sending non-protected broadcast com.vivo.action.KEYGUARD_STATE_CHANGED from system 1805:com.android.systemui/u0a70 pkg com.android.systemui
+10-09 12:13:55.713  1297  2453 E ActivityManager: Sending non-protected broadcast com.vivo.action.KEYGUARD_STATE_CHANGED from system 1805:com.android.systemui/u0a70 pkg com.android.systemui
